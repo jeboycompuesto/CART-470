@@ -7,6 +7,8 @@ An individual record of my research, contributions, decisions, and reflections t
 
 ## Weekly entries
 
+- [Week 11 — Moving toward user testing](journal/week-11/README.md) · December 2, 2026
+
 - [Week 10 — New campus recordings and photos before the final](journal/week-10/README.md) · November 25, 2026
 
 - [Week 7 — Connecting accessibility research to the prototype](journal/week-07/README.md) · November 4, 2026
